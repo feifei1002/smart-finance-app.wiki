@@ -29,7 +29,7 @@ Why this name: A modern twist on the word 'ledger', which is a traditional accou
 
 ## Spendle
 
-** Spend smarter, save more.**
+**Spend smarter, save more.**
 
 Why this name: A playful and catchy combination of "spend" and "handle", hints at smart spending habits.
 
