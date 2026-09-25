@@ -40,3 +40,23 @@ Why this name: Combining "money" and "analytics". Suggests intelligent financial
 ## Unifi
 
 Why this name: Combining "unite" and "finance". Meaning one place for all accounts.
+
+## Tracky
+
+Why this name: A catchy phrase that means to track your finance.
+
+## Lucrum
+
+Why this name: Latin names for profits/gains. Incentive for managing wealth.
+
+## Vault
+
+Why this name: Metaphor for keeping your finance in one secure vault. 
+
+## PurseIQ
+
+Why this name: The smarter way of managing your finance. Intelligent + Personal Finance.
+
+## Fibrance
+
+Why this name: No meaning. Fei + Brian + Finance.
